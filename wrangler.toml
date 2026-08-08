@@ -5,7 +5,7 @@ workers_dev = false
 
 [[kv_namespaces]]
 binding = "KV"
-id = "directlink-cache"
+id = "5816d169b038495c98d09a5978cd7be6"
 
 [vars]
 PATH_PREFIX = ""
